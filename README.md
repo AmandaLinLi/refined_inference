@@ -1,4 +1,4 @@
-# Variance Inference for Asymptotically Linear Estimators with Second-Order Remainders Simulation Code
+# Simulation Code
 
 **Refined Inference for Asymptotically Linear Estimators with Non-Negligible Second-Order Remainders**
 
